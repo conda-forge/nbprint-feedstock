@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: nbprint
-  version: "0.13.1"
+  version: "0.14.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: a3430b82afbd205f02050844901d7b34f1d724e69c1d49451db64c8ed4dbfe69
+  sha256: 62783f78eed28a47b4172026ca76f28ae8aa70658aafdf7529c5dc175be1fa8e
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
